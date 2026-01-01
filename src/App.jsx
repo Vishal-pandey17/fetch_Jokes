@@ -30,7 +30,7 @@ function App() {
 return (
    <div className="container">
      <div className="card">
-         <h2>Random Joke</h2>
+         <h1>Random Joke</h1>
          <p className="subtitle">Click the button to fetch a fresh one.</p>
 
          <button onClick={fetchJoke} disabled={loading}>
@@ -54,9 +54,9 @@ return (
            <>
               <p className="error">Could not fetch a joke. Try again.</p>
 
-              <span className="retry" onClick={fetchJoke}>
+              <button className="retry" onClick={fetchJoke}>
               Try again
-            </span>
+            </button>
            </>
 
         )}
